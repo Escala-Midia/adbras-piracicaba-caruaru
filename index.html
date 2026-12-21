@@ -1,218 +1,318 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#0b1017">
-  <title>ADBRAS Piracicaba Caruaru — Assembleia de Deus Ministério de Madureira</title>
-  <meta name="description" content="Site oficial da ADBRAS Piracicaba Caruaru (Assembleia de Deus Ministério de Madureira). Confira horários de cultos, próximos eventos, agenda mensal, congregações e canais de atendimento.">
-  <meta name="robots" content="index, follow">
-
-  <!-- Open Graph / Compartilhamento Social -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#041948">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Site oficial da ADBRAS Piracicaba Caruaru — Regional 13. Congregações, agenda mensal, próximos eventos, álbuns oficiais e localização da sede.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:site_name" content="ADBRAS Piracicaba Caruaru">
-  <meta property="og:title" content="ADBRAS Piracicaba Caruaru — Uma Igreja Família">
-  <meta property="og:description" content="Horários de cultos, próximos eventos, agenda mensal e congregações da ADBRAS Piracicaba em Caruaru - PE.">
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="ADBRAS Piracicaba Caruaru">
-  <meta name="twitter:description" content="Assembleia de Deus Ministério de Madureira — Piracicaba, Caruaru - PE.">
-
-  <!-- Favicon SVG Vetorial Leve (Zero Base64 gigante) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1017'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23d4af37' stroke-width='2.5'/%3E%3Cpath d='M32 14v36M21 25h22' stroke='%23f7f1df' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
-
-  <!-- Google Fonts Otimizado (Apenas pesos realmente utilizados) -->
+  <meta property="og:title" content="ADBRAS Piracicaba Caruaru | Regional 13">
+  <meta property="og:description" content="Informações oficiais, cultos, próximos eventos, 13 congregações, álbuns de fotos e localização em Caruaru.">
+  <meta property="og:image" content="assets/logo.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="ADBRAS R13">
+  <title>ADBRAS Piracicaba Caruaru | Regional 13</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="styles.css">
-
-  <!-- Dados Estruturados Schema.org -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Church",
-    "name": "ADBRAS Piracicaba Caruaru",
-    "alternateName": "Assembleia de Deus Ministério de Madureira - Piracicaba Caruaru",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Caruaru",
-      "addressRegion": "PE",
-      "addressCountry": "BR"
-    }
-  }
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
-  <header class="site-header" id="topo">
-    <div class="container header-inner">
-      <a href="#topo" class="brand" aria-label="ADBRAS Piracicaba Caruaru - Início">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 48 48" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="2" opacity="0.85"/>
-            <path d="M24 10V38M15 19H33" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
-            <path d="M13 33C17 29.5 31 29.5 35 33" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
-          </svg>
-        </span>
-        <span class="brand-text">
-          <strong>ADBRAS</strong>
-          <span>Piracicaba • Caruaru</span>
-        </span>
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-bar">
+      <a class="brand" href="#inicio" aria-label="ADBRAS Piracicaba Caruaru — Regional 13, ir para o início">
+        <div class="brand-mark">
+          <img src="assets/logo-sm.png" alt="Logo ADBRAS Piracicaba Caruaru" width="50" height="50" decoding="async">
+        </div>
+        <span>ADBRAS <b>REGIONAL 13</b><br>CARUARU</span>
       </a>
 
-      <button
-        type="button"
-        class="menu"
-        id="menuToggle"
-        aria-label="Abrir menu de navegação"
-        aria-expanded="false"
-        aria-controls="primaryNav"
-      >
-        <svg class="icon-menu" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
-          <line x1="3" y1="6" x2="21" y2="6"/>
-          <line x1="3" y1="12" x2="21" y2="12"/>
-          <line x1="3" y1="18" x2="21" y2="18"/>
-        </svg>
-        <svg class="icon-close" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
-          <line x1="18" y1="6" x2="6" y2="18"/>
-          <line x1="6" y1="6" x2="18" y2="18"/>
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#congregacoes">Congregações</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#fotos">Álbuns</a>
+        <a href="#localizacao">Localização</a>
+        <button type="button" class="nav-media-btn" data-open-media>
+          <span class="btn-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="16" r="1.2" fill="currentColor"/></svg>
+          </span>
+          Área da Mídia
+        </button>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuOpenBtn" aria-label="Abrir menu lateral" aria-expanded="false" aria-controls="sideDrawer">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
         </svg>
       </button>
-
-      <nav class="primary-nav" id="primaryNav" aria-label="Navegação principal">
-        <a href="#acessos">Acessos</a>
-        <a href="#eventos">Próximos Eventos</a>
-        <a href="#agenda">Agenda Mensal</a>
-        <a href="#cultos">Cultos</a>
-        <a href="#congregacoes">Congregações</a>
-      </nav>
     </div>
   </header>
 
+  <!-- Menu lateral deslizante (drawer) -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="side-drawer" id="sideDrawer" role="dialog" aria-modal="true" aria-label="Menu de navegação" aria-hidden="true" inert>
+    <div class="drawer-head">
+      <div class="drawer-brand">
+        <div class="brand-mark brand-mark-sm">
+          <img src="assets/logo-sm.png" alt="" width="40" height="40" decoding="async">
+        </div>
+        <div>
+          <strong>ADBRAS Regional 13</strong>
+          <small>Caruaru — PE</small>
+        </div>
+      </div>
+      <button type="button" class="icon-btn" id="menuCloseBtn" aria-label="Fechar menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="drawer-nav" aria-label="Menu lateral">
+      <a class="drawer-link" href="#inicio" data-drawer-close>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.2 12 4l8 7.2V19a1.5 1.5 0 0 1-1.5 1.5H14v-5.5h-4v5.5H5.5A1.5 1.5 0 0 1 4 19v-7.8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        <span>Início</span>
+      </a>
+      <a class="drawer-link" href="#sobre" data-drawer-close>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 10.8v5.4M12 7.6h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span>Sobre nós</span>
+      </a>
+      <a class="drawer-link" href="#agenda" data-drawer-close>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 3.6v3M16 3.6v3M4 9.5h16M8 13.5h3M8 16.8h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <span>Agenda Mensal</span>
+      </a>
+      <a class="drawer-link" href="#proximos-eventos" data-drawer-close>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 3.6v3M16 3.6v3M4 9.5h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="m9.5 14.8 1.9 1.9 3.6-3.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Próximos eventos</span>
+      </a>
+      <a class="drawer-link" href="#congregacoes" data-drawer-close>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="16" cy="8" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="16" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9.8 9.2 11 14M14.2 9.2 13 14M10.2 8h3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span>Congregações</span>
+      </a>
+      <a class="drawer-link" href="#fotos" data-drawer-close>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="10" r="1.4" fill="currentColor"/><path d="m6.5 17 4.2-4 2.8 2.5 2.2-2 2.3 3.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Álbuns de fotos</span>
+      </a>
+      <a class="drawer-link" href="#localizacao" data-drawer-close>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        <span>Localização</span>
+      </a>
+    </nav>
+
+    <div class="drawer-divider"></div>
+
+    <div class="drawer-actions">
+      <button type="button" class="btn primary drawer-media-btn" data-open-media>
+        <span class="btn-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="16" r="1.2" fill="currentColor"/></svg>
+        </span>
+        Área da Mídia
+      </button>
+
+      <a class="drawer-insta-link" id="drawerInstaLink" href="https://www.instagram.com/adbraspiracicabacaruaru/" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        <span>Instagram da Regional 13</span>
+      </a>
+    </div>
+
+    <div class="drawer-foot">
+      <small>Site oficial • Caruaru, PE</small>
+    </div>
+  </aside>
+
   <main id="conteudo-principal">
-    <!-- HERO -->
-    <section class="hero" aria-labelledby="heroTitle">
+    <!-- Hero -->
+    <section class="hero" id="inicio">
       <div class="hero-glow" aria-hidden="true"></div>
-      <div class="container hero-content">
-        <span class="hero-badge">Assembleia de Deus • Ministério de Madureira</span>
-        <h1 id="heroTitle">Uma igreja viva, acolhedora e firmada na Palavra</h1>
-        <p class="hero-lead">
-          Seja bem-vindo à <strong>ADBRAS Piracicaba Caruaru</strong>. Um lugar de comunhão, adoração e transformação para você e toda a sua família.
-        </p>
-        <div class="hero-actions">
-          <a href="#eventos" class="btn btn-primary">Ver Próximos Eventos</a>
-          <a href="#agenda" class="btn btn-outline">Agenda Mensal</a>
-        </div>
-
-        <div class="hero-highlights" aria-label="Resumo dos cultos semanais">
-          <div class="highlight-item">
-            <span class="highlight-day">Domingo</span>
-            <strong>18h30 • Culto da Família</strong>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="kicker">Site oficial • Regional 13</div>
+          <h1>A paz do Senhor,<br><span>povo de Deus!</span></h1>
+          <p>Este é o site oficial da <strong>ADBRAS PIRACICABA REGIONAL 13 — CARUARU</strong>. Aqui você pode encontrar os links dos Instagram das nossas congregações, a localização da nossa igreja-sede, a agenda mensal dos nossos cultos e os álbuns oficiais das fotos dos eventos.</p>
+          <div class="hero-buttons">
+            <a class="btn primary" href="#sobre">
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 10.8v5.4M12 7.7h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+              Conheça mais sobre nós
+            </a>
+            <a class="btn" href="#agenda">
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 3.8v3M16 3.8v3M4 9h16M8 13h3M8 16.5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </span>
+              Ver agenda
+            </a>
+            <a class="btn" href="#fotos">
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="10" r="1.4" fill="currentColor"/><path d="m6.5 17 4.2-4 2.8 2.5 2.2-2 2.3 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Ver álbuns de fotos
+            </a>
           </div>
-          <div class="highlight-item">
-            <span class="highlight-day">Quarta-feira</span>
-            <strong>19h30 • Culto de Ensino</strong>
-          </div>
-          <div class="highlight-item">
-            <span class="highlight-day">Sexta-feira</span>
-            <strong>19h30 • Oração e Libertação</strong>
+        </div>
+
+        <div class="logo-card">
+          <div class="logo-ring">
+            <img src="assets/logo.png" alt="ADBRAS Piracicaba Caruaru Regional 13" width="560" height="560" fetchpriority="high" decoding="async">
           </div>
         </div>
       </div>
     </section>
 
-    <!-- LINKS & ACESSOS RÁPIDOS -->
-    <section class="section" id="acessos" aria-labelledby="acessosTitle">
+    <!-- Sobre / Acessos rápidos -->
+    <section id="sobre" class="section-band">
       <div class="container">
-        <div class="section-head">
-          <span class="section-eyebrow">Conecte-se Conosco</span>
-          <h2 id="acessosTitle">Links e Acessos Rápidos</h2>
-          <p>Canais oficiais, pedidos de oração, transmissões e contribuições em um só lugar.</p>
+        <div class="section-head reveal">
+          <div class="kicker">Bem-vindo</div>
+          <h2>Encontre tudo em um só lugar</h2>
+          <p>Informações oficiais da ADBRAS Piracicaba Caruaru — Regional 13.</p>
         </div>
 
-        <div class="cards" id="linksGrid" role="list">
-          <!-- Renderizado dinamicamente via app.js -->
-        </div>
-      </div>
-    </section>
-
-    <!-- PRÓXIMOS EVENTOS -->
-    <section class="section section-alt" id="eventos" aria-labelledby="eventosTitle">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-eyebrow">Programação Especial</span>
-          <h2 id="eventosTitle">Próximos Eventos</h2>
-          <p>Programe-se e participe dos próximos encontros, congressos e cultos especiais.</p>
-        </div>
-
-        <div class="upcoming-grid" id="upcomingGrid" role="list">
-          <!-- Renderizado dinamicamente via app.js -->
-        </div>
-      </div>
-    </section>
-
-    <!-- AGENDA MENSAL -->
-    <section class="section" id="agenda" aria-labelledby="agendaTitle">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-eyebrow">Calendário do Mês</span>
-          <h2 id="agendaTitle">Agenda Mensal</h2>
-          <p>Acompanhe todas as atividades e reuniões programadas para este mês.</p>
-        </div>
-
-        <div class="agenda-wrapper">
-          <ul class="agenda-list" id="agendaList">
-            <!-- Renderizado dinamicamente via app.js -->
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- HORÁRIOS FIXOS & CONGREGAÇÕES -->
-    <section class="section section-alt" id="cultos" aria-labelledby="cultosTitle">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-eyebrow">Onde Estamos</span>
-          <h2 id="cultosTitle">Templo Sede e Congregações</h2>
-          <p>Visite a unidade mais próxima de você em Caruaru e região.</p>
-        </div>
-
-        <div class="cong-grid" id="congregacoes">
-          <article class="cong">
-            <span class="cong-tag">Templo Sede</span>
-            <h3>ADBRAS Piracicaba</h3>
-            <p>Bairro Piracicaba — Caruaru, PE</p>
-            <ul class="cong-times">
-              <li><strong>Domingo:</strong> EBD às 09h00 | Culto às 18h30</li>
-              <li><strong>Quarta:</strong> Culto de Doutrina às 19h30</li>
-              <li><strong>Sexta:</strong> Oração e Vitória às 19h30</li>
-            </ul>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="16" cy="8" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="16" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9.8 9.2 11 14M14.2 9.2 13 14M10.2 8h3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Congregações</h3>
+            <p>Acesse os Instagram das nossas <span id="congCountText">13</span> congregações.</p>
+            <a class="btn" href="#congregacoes">Ver links</a>
           </article>
 
-          <article class="cong">
-            <span class="cong-tag">Congregação</span>
-            <h3>Setor Norte</h3>
-            <p>Caruaru — PE</p>
-            <ul class="cong-times">
-              <li><strong>Domingo:</strong> Culto da Família às 18h30</li>
-              <li><strong>Quinta:</strong> Culto de Ensino às 19h30</li>
-            </ul>
+          <article class="card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 3.8v3M16 3.8v3M4 9h16M8 13h3M8 16.5h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Agenda Mensal</h3>
+            <p>Confira dias e horários dos cultos e reuniões.</p>
+            <a class="btn" href="#agenda">Ver agenda</a>
           </article>
 
-          <article class="cong">
-            <span class="cong-tag">Congregação</span>
-            <h3>Setor Sul</h3>
-            <p>Caruaru — PE</p>
-            <ul class="cong-times">
-              <li><strong>Domingo:</strong> Culto da Família às 18h30</li>
-              <li><strong>Terça:</strong> Círculo de Oração às 19h30</li>
-            </ul>
+          <article class="card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+            </div>
+            <h3>Localização</h3>
+            <p>Veja o endereço da nossa sede em Caruaru.</p>
+            <a class="btn" href="#localizacao">Ver local</a>
           </article>
+
+          <article class="card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="10" r="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m6.5 17 4.2-4 2.8 2.5 2.2-2 2.3 3.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Álbuns de Fotos</h3>
+            <p>Acesse o álbum oficial de fotos dos eventos.</p>
+            <a class="btn" href="#fotos">Ver álbum</a>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3.7" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg>
+            </div>
+            <h3>Instagram Oficial</h3>
+            <p>Acompanhe as publicações da Regional 13.</p>
+            <a class="btn" id="officialInstaCardBtn" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/adbraspiracicabacaruaru/">Instagram</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Agenda Mensal -->
+    <section class="dark" id="agenda">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="kicker">Programação</div>
+          <h2>Agenda Mensal</h2>
+          <p>Confira os horários oficiais dos cultos, reuniões e cursos.</p>
+        </div>
+        <div class="panel reveal">
+          <div class="agenda" id="agendaList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Próximos Eventos -->
+    <section class="dark section-tight-top" id="proximos-eventos">
+      <div class="container">
+        <div class="panel upcoming reveal">
+          <div class="upcoming-head">
+            <div>
+              <div class="kicker">Agenda da Regional 13</div>
+              <h3>Próximos eventos da nossa igreja</h3>
+              <p>Confira os próximos compromissos e programe-se para estar conosco.</p>
+            </div>
+          </div>
+          <div class="upcoming-grid" id="upcomingGrid"></div>
+          <div class="calendar-btn">
+            <a class="btn primary" id="calendarBtn" href="#proximos-eventos">
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 3.8v3M16 3.8v3M4 9h16M8 13h.01M12 13h.01M16 13h.01M8 16.5h.01M12 16.5h.01M16 16.5h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+              Acessar calendário da igreja
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Congregações -->
+    <section id="congregacoes" class="section-band">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="kicker">Regional 13</div>
+          <h2>Nossas congregações</h2>
+          <p>Encontre os perfis oficiais das congregações da Regional 13.</p>
+        </div>
+        <div class="congregations" id="congregationsList"></div>
+      </div>
+    </section>
+
+    <!-- Álbuns de Fotos -->
+    <section class="dark" id="fotos">
+      <div class="container">
+        <div class="photo-box reveal" id="photoBox"></div>
+      </div>
+    </section>
+
+    <!-- Localização -->
+    <section id="localizacao" class="section-band">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="kicker">Onde estamos</div>
+          <h2>Localização da sede</h2>
+          <p>Visite a ADBRAS Piracicaba Caruaru — Regional 13.</p>
+        </div>
+        <div class="location">
+          <div class="panel reveal" id="locationPanel"></div>
+          <div class="map-card reveal" id="mapCard"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram Oficial -->
+    <section class="dark" id="instagram-oficial">
+      <div class="container">
+        <div class="section-head section-head-final reveal">
+          <div class="kicker">Siga a Regional 13</div>
+          <h2>Instagram oficial</h2>
+          <p>Acompanhe as notícias, cultos, eventos e registros da ADBRAS Piracicaba Caruaru.</p>
+          <a class="btn primary cta-top" id="officialInstaBtn" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/adbraspiracicabacaruaru/">
+            Instagram da Regional 13
+            <span class="btn-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
         </div>
       </div>
     </section>
@@ -220,205 +320,133 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-brand">
-        <strong>ADBRAS Piracicaba Caruaru</strong>
-        <span>Assembleia de Deus Ministério de Madureira</span>
+      <div>
+        <strong>ADBRAS PIRACICABA CARUARU — REGIONAL 13</strong>
+        <p>Site oficial • Caruaru, PE</p>
       </div>
-      <p class="footer-copy">
-        <span id="secretAdminTrigger" class="secret-trigger" title="">&copy;</span> 2026 ADBRAS Piracicaba Caruaru. Todos os direitos reservados.
-      </p>
+      <button type="button" class="footer-media-btn" data-open-media>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="16" r="1.1" fill="currentColor"/></svg>
+        Área da Mídia
+      </button>
     </div>
   </footer>
 
-  <!-- MODAL DISCRETO DE AUTENTICAÇÃO (SENHA) -->
+  <!-- Modal de Autenticação da Área da Mídia -->
   <div class="modal-backdrop" id="authModal" hidden aria-hidden="true">
-    <div class="modal-dialog modal-auth" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
-      <div class="modal-header">
-        <h3 id="authModalTitle">Acesso Restrito</h3>
+    <div class="modal-card modal-sm" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+      <div class="modal-head">
+        <div>
+          <span class="kicker kicker-sm">Acesso restrito</span>
+          <h2 id="authModalTitle">Área da Mídia</h2>
+        </div>
         <button type="button" class="icon-btn" data-close-modal="authModal" aria-label="Fechar janela">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
         </button>
       </div>
-      <form id="authForm" class="modal-body" autocomplete="off">
-        <p class="modal-desc">Digite a senha de 4 dígitos para gerenciar eventos, links e agenda mensal.</p>
-        <div class="field-group">
-          <label for="adminPinInput" class="sr-only">Senha de acesso</label>
-          <input
-            type="password"
-            id="adminPinInput"
-            class="pin-input"
-            inputmode="numeric"
-            pattern="[0-9]*"
-            maxlength="4"
-            placeholder="••••"
-            required
-          >
+
+      <!-- Tela 1: Login -->
+      <form id="loginForm" class="modal-body" autocomplete="off" novalidate>
+        <p class="modal-intro">Entre com a senha da equipe para gerenciar próximos eventos, horários da agenda, álbuns de fotos e links das congregações.</p>
+        <div class="field">
+          <label for="loginPassword">Senha de acesso</label>
+          <div class="password-wrap">
+            <input type="password" id="loginPassword" name="password" placeholder="Digite a senha da mídia" required autocomplete="current-password">
+            <button type="button" class="eye-btn" data-toggle-pass="loginPassword" aria-label="Mostrar senha" aria-pressed="false"></button>
+          </div>
         </div>
-        <p class="auth-error" id="authError" role="alert" hidden>Senha incorreta. Tente novamente.</p>
+        <p class="form-error" id="loginError" role="alert" hidden></p>
+        <div class="modal-hint">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 10.8v5.2M12 7.6h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>No primeiro acesso, use a senha inicial provisória para definir uma nova senha permanente.</span>
+        </div>
         <div class="modal-actions">
           <button type="button" class="btn btn-ghost" data-close-modal="authModal">Cancelar</button>
-          <button type="submit" class="btn btn-primary">Entrar</button>
+          <button type="submit" class="btn primary" id="loginSubmitBtn">Entrar</button>
+        </div>
+      </form>
+
+      <!-- Tela 2: Troca obrigatória de senha no 1º acesso -->
+      <form id="forceChangeForm" class="modal-body" autocomplete="off" hidden novalidate>
+        <div class="callout-warn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 21 19H3L12 3.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 9.5v4.5M12 16.5h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>Primeiro acesso detectado: crie uma senha definitiva para liberar o painel.</span>
+        </div>
+        <div class="field">
+          <label for="newPassFirst">Nova senha definitiva</label>
+          <div class="password-wrap">
+            <input type="password" id="newPassFirst" name="newPassword" placeholder="Mínimo de 6 caracteres" minlength="6" required autocomplete="new-password">
+            <button type="button" class="eye-btn" data-toggle-pass="newPassFirst" aria-label="Mostrar senha" aria-pressed="false"></button>
+          </div>
+          <div class="strength-bar" aria-hidden="true"><span id="firstStrengthFill"></span></div>
+          <small class="field-help" id="firstStrengthLabel">Use pelo menos 6 caracteres (evite a senha provisória).</small>
+        </div>
+        <div class="field">
+          <label for="confirmPassFirst">Confirmar nova senha</label>
+          <div class="password-wrap">
+            <input type="password" id="confirmPassFirst" name="confirmPassword" placeholder="Repita a nova senha" minlength="6" required autocomplete="new-password">
+            <button type="button" class="eye-btn" data-toggle-pass="confirmPassFirst" aria-label="Mostrar senha" aria-pressed="false"></button>
+          </div>
+        </div>
+        <p class="form-error" id="forceChangeError" role="alert" hidden></p>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" id="forceChangeCancelBtn">Voltar</button>
+          <button type="submit" class="btn primary">Salvar senha e acessar</button>
         </div>
       </form>
     </div>
   </div>
 
-  <!-- PAINEL ADMINISTRATIVO OCULTO -->
-  <div class="modal-backdrop" id="adminModal" hidden aria-hidden="true">
-    <div class="modal-dialog modal-admin" role="dialog" aria-modal="true" aria-labelledby="adminPanelTitle">
-      <div class="modal-header">
-        <div>
-          <span class="admin-badge">Painel Administrativo</span>
-          <h3 id="adminPanelTitle">Gerenciar Conteúdo do Site</h3>
+  <!-- Painel Principal da Área da Mídia -->
+  <div class="modal-backdrop" id="mediaModal" hidden aria-hidden="true">
+    <div class="modal-card modal-lg" role="dialog" aria-modal="true" aria-labelledby="mediaModalTitle">
+      <div class="modal-head modal-head-panel">
+        <div class="panel-title-group">
+          <span class="kicker kicker-sm">Gerenciamento oficial</span>
+          <h2 id="mediaModalTitle">Painel da Mídia</h2>
         </div>
-        <div class="header-controls">
-          <button type="button" class="btn btn-ghost btn-sm" id="adminLogoutBtn">Bloquear</button>
-          <button type="button" class="icon-btn" data-close-modal="adminModal" aria-label="Fechar painel">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        <div class="panel-head-actions">
+          <span class="sync-badge" id="syncBadge">Modo local</span>
+          <button type="button" class="btn btn-sm btn-ghost" id="logoutBtn">Sair</button>
+          <button type="button" class="icon-btn" data-close-modal="mediaModal" aria-label="Fechar painel">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
           </button>
         </div>
       </div>
 
-      <!-- Abas de Navegação -->
-      <div class="admin-tabs" role="tablist" aria-label="Seções editáveis">
-        <button type="button" class="admin-tab is-active" role="tab" aria-selected="true" data-tab="tabEvents">
-          Próximos Eventos
-        </button>
-        <button type="button" class="admin-tab" role="tab" aria-selected="false" data-tab="tabLinks">
-          Links Rápidos
-        </button>
-        <button type="button" class="admin-tab" role="tab" aria-selected="false" data-tab="tabAgenda">
-          Agenda Mensal
-        </button>
+      <div class="storage-notice" id="storageNotice"></div>
+
+      <div class="panel-tabs" role="tablist" aria-label="Seções do painel">
+        <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="eventos">Eventos</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="agenda">Agenda</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="fotos">Fotos</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="congregacoes">Congregações</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="config">Config & Segurança</button>
       </div>
 
-      <div class="modal-body admin-body">
-        <!-- ABA 1: PRÓXIMOS EVENTOS -->
-        <div class="admin-pane is-active" id="tabEvents" role="tabpanel">
-          <form id="formAddEvent" class="admin-form">
-            <h4>Adicionar Novo Evento</h4>
-            <div class="form-grid">
-              <div class="field-group">
-                <label for="evTitle">Título do Evento *</label>
-                <input type="text" id="evTitle" placeholder="Ex: Santa Ceia do Senhor" required>
-              </div>
-              <div class="field-group">
-                <label for="evDate">Data *</label>
-                <input type="text" id="evDate" placeholder="Ex: 20 Dez" required>
-              </div>
-              <div class="field-group">
-                <label for="evTime">Horário *</label>
-                <input type="text" id="evTime" placeholder="Ex: 19h00" required>
-              </div>
-              <div class="field-group">
-                <label for="evTag">Categoria</label>
-                <input type="text" id="evTag" placeholder="Ex: Culto Especial">
-              </div>
-              <div class="field-group field-full">
-                <label for="evLocation">Local</label>
-                <input type="text" id="evLocation" placeholder="Ex: Templo Sede — Piracicaba">
-              </div>
-              <div class="field-group field-full">
-                <label for="evDesc">Descrição breve</label>
-                <textarea id="evDesc" rows="2" placeholder="Detalhes adicionais do evento..."></textarea>
-              </div>
-            </div>
-            <button type="submit" class="btn btn-primary btn-block">Adicionar Evento</button>
-          </form>
+      <div class="modal-body panel-body" id="panelTabContent"></div>
+    </div>
+  </div>
 
-          <div class="admin-list-section">
-            <h4>Eventos Cadastrados</h4>
-            <ul class="admin-items" id="adminEventsList"></ul>
-          </div>
-        </div>
-
-        <!-- ABA 2: LINKS RÁPIDOS -->
-        <div class="admin-pane" id="tabLinks" role="tabpanel" hidden>
-          <form id="formAddLink" class="admin-form">
-            <h4>Adicionar Novo Link</h4>
-            <div class="form-grid">
-              <div class="field-group">
-                <label for="lkTitle">Título do Link *</label>
-                <input type="text" id="lkTitle" placeholder="Ex: Pedido de Oração" required>
-              </div>
-              <div class="field-group">
-                <label for="lkBtnText">Texto do Botão *</label>
-                <input type="text" id="lkBtnText" placeholder="Ex: Enviar Pedido" required>
-              </div>
-              <div class="field-group field-full">
-                <label for="lkUrl">URL ou Âncora *</label>
-                <input type="text" id="lkUrl" placeholder="Ex: https://wa.me/5581999999999 ou #cultos" required>
-              </div>
-              <div class="field-group">
-                <label for="lkIcon">Ícone</label>
-                <select id="lkIcon">
-                  <option value="prayer">Oração / Mãos</option>
-                  <option value="video">Transmissão / Vídeo</option>
-                  <option value="heart">Oferta / Contribuição</option>
-                  <option value="bible">Palavra / Estudo</option>
-                  <option value="pin">Localização / Mapa</option>
-                  <option value="link">Link Externo</option>
-                </select>
-              </div>
-              <div class="field-group">
-                <label for="lkDesc">Descrição curta *</label>
-                <input type="text" id="lkDesc" placeholder="Ex: Envie seu pedido para nossa equipe de intercessão." required>
-              </div>
-            </div>
-            <button type="submit" class="btn btn-primary btn-block">Adicionar Link</button>
-          </form>
-
-          <div class="admin-list-section">
-            <h4>Links Ativos</h4>
-            <ul class="admin-items" id="adminLinksList"></ul>
-          </div>
-        </div>
-
-        <!-- ABA 3: AGENDA MENSAL -->
-        <div class="admin-pane" id="tabAgenda" role="tabpanel" hidden>
-          <form id="formAddAgenda" class="admin-form">
-            <h4>Adicionar Item na Agenda Mensal</h4>
-            <div class="form-grid">
-              <div class="field-group">
-                <label for="agDay">Dia / Data *</label>
-                <input type="text" id="agDay" placeholder="Ex: 15/12 (Terça)" required>
-              </div>
-              <div class="field-group">
-                <label for="agTime">Horário *</label>
-                <input type="text" id="agTime" placeholder="Ex: 19h30" required>
-              </div>
-              <div class="field-group">
-                <label for="agTitle">Atividade / Culto *</label>
-                <input type="text" id="agTitle" placeholder="Ex: Culto de Missões" required>
-              </div>
-              <div class="field-group">
-                <label for="agDept">Departamento / Local</label>
-                <input type="text" id="agDept" placeholder="Ex: SEMAD • Templo Sede">
-              </div>
-            </div>
-            <button type="submit" class="btn btn-primary btn-block">Adicionar à Agenda</button>
-          </form>
-
-          <div class="admin-list-section">
-            <div class="admin-list-header">
-              <h4>Itens da Agenda Mensal</h4>
-              <button type="button" class="btn btn-danger btn-sm" id="clearAllAgendaBtn">Apagar Toda Agenda</button>
-            </div>
-            <ul class="admin-items" id="adminAgendaList"></ul>
-          </div>
-        </div>
+  <!-- Diálogo interno de confirmação -->
+  <div class="modal-backdrop modal-top" id="confirmModal" hidden aria-hidden="true">
+    <div class="modal-card modal-xs" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmMessage">
+      <div class="modal-head">
+        <h2 id="confirmTitle">Confirmar ação</h2>
       </div>
-
-      <div class="modal-footer admin-footer">
-        <button type="button" class="btn btn-ghost btn-sm" id="exportDataBtn">Exportar Backup</button>
-        <button type="button" class="btn btn-ghost btn-sm" id="resetDefaultBtn">Restaurar Padrão</button>
+      <div class="modal-body">
+        <p class="modal-intro" id="confirmMessage"></p>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" id="confirmCancelBtn">Cancelar</button>
+          <button type="button" class="btn btn-danger" id="confirmOkBtn">Confirmar</button>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- TOAST FEEDBACK -->
-  <div class="toast" id="appToast" role="status" aria-live="polite" hidden></div>
+  <!-- Notificações (toasts) -->
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="true"></div>
 
-  <script src="app.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/script.js" defer></script>
 </body>
 </html>
